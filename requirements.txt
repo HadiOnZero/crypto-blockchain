@@ -1,0 +1,7 @@
+hashlib==20081119
+json==2.0.9
+time==2021.10.8
+secrets==1.0.0
+ecdsa==0.18.0
+flask==2.3.3
+requests==2.31.0
